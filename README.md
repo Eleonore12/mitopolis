@@ -113,3 +113,7 @@ The OCR engine (Tesseract compiled to WebAssembly) is copied from `node_modules`
 - Snap a photo of a meal and have it analysed, for days without Foodvisor.
 - A home-screen widget with live stats: level, resources, smog.
 - More wonders tied to real measures, and a richer late game for the Metropolis.
+
+## License
+
+[MIT](LICENSE). Use it, fork it, build your own city. The health data stays yours: none of it is in this repository.

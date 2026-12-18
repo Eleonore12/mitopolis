@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Mitopolis — ta santé en city-builder. POC personnel branché sur Oura et Garmin.",
+  "license": "MIT",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
